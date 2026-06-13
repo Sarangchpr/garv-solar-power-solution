@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garv Solar Power Solution</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+line-height:1.6;
+color:#333;
+}
+
+header{
+background:#0c4a6e;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:#fff;
+font-size:28px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1509391366360-2e959784a276');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#f59e0b;
+padding:14px 30px;
+text-decoration:none;
+color:white;
+border-radius:5px;
+font-weight:600;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0c4a6e;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+padding:30px;
+background:#f8fafc;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0c4a6e;
+}
+
+.why{
+background:#f1f5f9;
+}
+
+.why ul{
+max-width:900px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+list-style:none;
+}
+
+.why li{
+background:white;
+padding:15px;
+border-radius:8px;
+}
+
+.contact{
+background:#0c4a6e;
+color:white;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:5px;
+}
+
+form button{
+background:#f59e0b;
+border:none;
+padding:14px 25px;
+color:white;
+font-weight:600;
+cursor:pointer;
+border-radius:5px;
+}
+
+footer{
+background:#082f49;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:35px;
+}
+
+.about,
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">GARV SOLAR</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Power Your Future With Solar Energy</h1>
+
+<p>Reliable Solar Installation Services for Homes, Businesses & Industries</p>
+
+<a href="tel:+919897325070" class="btn">Call Now</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+<div>
+<h3>Garv Solar Power Solution</h3>
+
+<p>
+Garv Solar Power Solution is committed to providing high-quality solar energy
+solutions across Uttarakhand and nearby regions. We specialize in rooftop
+solar installations, commercial solar systems, industrial solar projects,
+solar water pumps, and maintenance services.
+</p>
+
+<br>
+
+<p>
+Our mission is to help customers reduce electricity bills and adopt clean,
+renewable energy for a sustainable future.
+</p>
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1">
+</div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Residential Solar</h3>
+<p>Complete rooftop solar solutions for homes.</p>
+</div>
+
+<div class="card">
+<h3>Commercial Solar</h3>
+<p>Cost-effective solar systems for shops, hotels and offices.</p>
+</div>
+
+<div class="card">
+<h3>Industrial Solar</h3>
+<p>High-capacity solar power solutions for industries.</p>
+</div>
+
+<div class="card">
+<h3>Solar Water Pumps</h3>
+<p>Efficient solar pumping systems for agriculture.</p>
+</div>
+
+<div class="card">
+<h3>Maintenance Services</h3>
+<p>Annual maintenance and performance monitoring.</p>
+</div>
+
+<div class="card">
+<h3>Subsidy Assistance</h3>
+<p>Complete guidance for government solar subsidy schemes.</p>
+</div>
+
+</div>
+</section>
+
+<section class="why">
+<h2 class="section-title">Why Choose Us</h2>
+
+<ul>
+<li>✓ Quality Solar Panels</li>
+<li>✓ Expert Installation Team</li>
+<li>✓ Competitive Pricing</li>
+<li>✓ Government Subsidy Guidance</li>
+<li>✓ Fast Project Execution</li>
+<li>✓ After-Sales Support</li>
+<li>✓ Customized Solutions</li>
+<li>✓ Long-Term Savings</li>
+</ul>
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title" style="color:white;">Contact Us</h2>
+
+<div class="contact-grid">
+
+<div>
+<h3>Garv Solar Power Solution</h3>
+
+<p><strong>Address:</strong><br>
+Roorkee, Uttarakhand, India
+</p>
+
+<br>
+
+<p><strong>Phone:</strong><br>
++91 98973 25070
+</p>
+
+<br>
+
+<p><strong>Email:</strong><br>
+info@garvsolarpower.com
+</p>
+</div>
+
+<div>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="email" placeholder="Email Address">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button type="submit">Send Inquiry</button>
+</form>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Garv Solar Power Solution | Roorkee, Uttarakhand
+</footer>
+
+</body>
+</html>
